@@ -1,0 +1,4 @@
+body { font-family: system-ui, sans-serif; margin: 0 auto; max-width: 60rem;
+       padding: 1rem; background: #eef6f4; color: #0f3536; }
+nav a { margin-right: 1rem; color: #0d7a70; }
+input, button { display: block; margin: .5rem 0; padding: .6rem; }
